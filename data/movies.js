@@ -1,12 +1,29 @@
 const movies = [
-    { id: 1, title: "Inception", rating: 8.8, imageUrl: "https://picsum.photos/300/450?random=1" },
-    { id: 2, title: "The Shawshank Redemption", rating: 9.3, imageUrl: "https://picsum.photos/300/450?random=2" },
-    { id: 3, title: "The Dark Knight", rating: 9.0, imageUrl: "https://picsum.photos/300/450?random=3" },
-    { id: 4, title: "Pulp Fiction", rating: 8.9, imageUrl: "https://picsum.photos/300/450?random=4" },
-    { id: 5, title: "Forrest Gump", rating: 8.8, imageUrl: "https://picsum.photos/300/450?random=5" },
-    { id: 6, title: "The Matrix", rating: 8.7, imageUrl: "https://picsum.photos/300/450?random=6" },
-    { id: 7, title: "Goodfellas", rating: 8.7, imageUrl: "https://picsum.photos/300/450?random=7" },
-    { id: 8, title: "The Silence of the Lambs", rating: 8.6, imageUrl: "https://picsum.photos/300/450?random=8" },
+    { id: 1, 
+      slug: "inception",
+      director: "Christopher Nolan",
+      releaseYear: 2010,
+      duration: "2h 28m",
+      description: "A thief who steals corporate secrets through the use of dream-sharing technology is given the inverse task of planting an idea into the mind of a C.E.O., but his tragic past may doom the project and his team to disaster.",
+      genres: ["Sci-Fi", "Action", "Thriller"],
+      title: "Inception",
+      actors: [ 
+        { name: "Leonardo DiCaprio", role: "Cobb" },
+        { name: "Joseph Gordon-Levitt", role: "Arthur" },
+        { name: "Elliot Page", role: "Ariadne" },
+        { name: "Tom Hardy", role: "Eames" },
+        { name: "Ken Watanabe", role: "Saito" }, 
+        ], 
+      rating: 8.8,
+      imageUrl: "https://picsum.photos/300/450?random=1"
+    },
+    { id: 2, slug: "the-shawshank-redemption", director: "Christopher Nolan", releaseYear: 2010, duration: "2h 28m", description: "A thief who steals corporate secrets through the use of dream-sharing technology is given the inverse task of planting an idea into the mind of a C.E.O., but his tragic past may doom the project and his team to disaster.", genres: ["Sci-Fi", "Action", "Thriller"], title: "The Shawshank Redemption", actors: [ { name: "Leonardo DiCaprio", role: "Cobb" }, { name: "Joseph Gordon-Levitt", role: "Arthur" }, { name: "Elliot Page", role: "Ariadne" }, { name: "Tom Hardy", role: "Eames" }, { name: "Ken Watanabe", role: "Saito" }, ], rating: 9.3, imageUrl: "https://picsum.photos/300/450?random=2" },
+    { id: 3, slug: "the-dark-knight", director: "Christopher Nolan", releaseYear: 2010, duration: "2h 28m", description: "A thief who steals corporate secrets through the use of dream-sharing technology is given the inverse task of planting an idea into the mind of a C.E.O., but his tragic past may doom the project and his team to disaster.", genres: ["Sci-Fi", "Action", "Thriller"], title: "The Dark Knight", actors: [ { name: "Leonardo DiCaprio", role: "Cobb" }, { name: "Joseph Gordon-Levitt", role: "Arthur" }, { name: "Elliot Page", role: "Ariadne" }, { name: "Tom Hardy", role: "Eames" }, { name: "Ken Watanabe", role: "Saito" }, ], rating: 9.0, imageUrl: "https://picsum.photos/300/450?random=3" },
+    { id: 4, slug: "pulp-fiction", director: "Christopher Nolan", releaseYear: 2010, duration: "2h 28m", description: "A thief who steals corporate secrets through the use of dream-sharing technology is given the inverse task of planting an idea into the mind of a C.E.O., but his tragic past may doom the project and his team to disaster.", genres: ["Sci-Fi", "Action", "Thriller"], title: "Pulp Fiction", actors: [ { name: "Leonardo DiCaprio", role: "Cobb" }, { name: "Joseph Gordon-Levitt", role: "Arthur" }, { name: "Elliot Page", role: "Ariadne" }, { name: "Tom Hardy", role: "Eames" }, { name: "Ken Watanabe", role: "Saito" }, ], rating: 8.9, imageUrl: "https://picsum.photos/300/450?random=4" },
+    { id: 5, slug: "forrest-gump", director: "Christopher Nolan", releaseYear: 2010, duration: "2h 28m", description: "A thief who steals corporate secrets through the use of dream-sharing technology is given the inverse task of planting an idea into the mind of a C.E.O., but his tragic past may doom the project and his team to disaster.", genres: ["Sci-Fi", "Action", "Thriller"], title: "Forrest Gump", actors: [ { name: "Leonardo DiCaprio", role: "Cobb" }, { name: "Joseph Gordon-Levitt", role: "Arthur" }, { name: "Elliot Page", role: "Ariadne" }, { name: "Tom Hardy", role: "Eames" }, { name: "Ken Watanabe", role: "Saito" }, ], rating: 8.8, imageUrl: "https://picsum.photos/300/450?random=5" },
+    { id: 6, slug: "the-matrix", director: "Christopher Nolan", releaseYear: 2010, duration: "2h 28m", description: "A thief who steals corporate secrets through the use of dream-sharing technology is given the inverse task of planting an idea into the mind of a C.E.O., but his tragic past may doom the project and his team to disaster.", genres: ["Sci-Fi", "Action", "Thriller"], title: "The Matrix", actors: [ { name: "Leonardo DiCaprio", role: "Cobb" }, { name: "Joseph Gordon-Levitt", role: "Arthur" }, { name: "Elliot Page", role: "Ariadne" }, { name: "Tom Hardy", role: "Eames" }, { name: "Ken Watanabe", role: "Saito" }, ], rating: 8.7, imageUrl: "https://picsum.photos/300/450?random=6" },
+    { id: 7, slug: "goodfellas", director: "Christopher Nolan", releaseYear: 2010, duration: "2h 28m", description: "A thief who steals corporate secrets through the use of dream-sharing technology is given the inverse task of planting an idea into the mind of a C.E.O., but his tragic past may doom the project and his team to disaster.", genres: ["Sci-Fi", "Action", "Thriller"], title: "Goodfellas", actors: [ { name: "Leonardo DiCaprio", role: "Cobb" }, { name: "Joseph Gordon-Levitt", role: "Arthur" }, { name: "Elliot Page", role: "Ariadne" }, { name: "Tom Hardy", role: "Eames" }, { name: "Ken Watanabe", role: "Saito" }, ], rating: 8.7, imageUrl: "https://picsum.photos/300/450?random=7" },
+    { id: 8, slug: "the-silence-of-the-lambs", director: "Christopher Nolan", releaseYear: 2010, duration: "2h 28m", description: "A thief who steals corporate secrets through the use of dream-sharing technology is given the inverse task of planting an idea into the mind of a C.E.O., but his tragic past may doom the project and his team to disaster.", genres: ["Sci-Fi", "Action", "Thriller"], title: "The Silence of the Lambs", actors: [ { name: "Leonardo DiCaprio", role: "Cobb" }, { name: "Joseph Gordon-Levitt", role: "Arthur" }, { name: "Elliot Page", role: "Ariadne" }, { name: "Tom Hardy", role: "Eames" }, { name: "Ken Watanabe", role: "Saito" }, ], rating: 8.6, imageUrl: "https://picsum.photos/300/450?random=8" },
 ]
 
 export { movies }
